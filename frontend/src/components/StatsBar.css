@@ -1,0 +1,17 @@
+.stats-bar {
+  display: flex; align-items: center; gap: 12px; font-size: 0.8em; opacity: 0.8;
+}
+.status-dot {
+  width: 8px; height: 8px; border-radius: 50%;
+}
+.status-dot.online { background: #4caf50; box-shadow: 0 0 6px #4caf50; }
+.status-dot.offline { background: #f44336; box-shadow: 0 0 6px #f44336; }
+.stat-item { white-space: nowrap; }
+.stat-gemini { color: #4fc3f7; }
+.stat-llmapi { color: #ce93d8; }
+.stat-ds { color: #81c784; }
+.stat-or { color: #ffb74d; }
+.stat-err { color: #ef5350; }
+.stat-yandex { color: #ff7043; }
+.stat-tokens { color: #b0bec5; }
+.stat-cost { color: #ffd54f; }

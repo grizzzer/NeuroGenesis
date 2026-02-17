@@ -1,0 +1,25 @@
+.event-feed { flex: 1; display: flex; flex-direction: column; min-height: 0; }
+.event-feed h3 { margin: 0 0 8px; }
+.feed-list {
+  flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 4px;
+  padding-right: 4px; min-height: 0;
+}
+.feed-list::-webkit-scrollbar { width: 4px; }
+.feed-list::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.2); border-radius: 2px; }
+.feed-item {
+  display: flex; align-items: flex-start; gap: 6px;
+  padding: 6px 8px; border-radius: 6px; font-size: 0.85em;
+  background: rgba(255,255,255,0.03); animation: fadeIn 0.3s;
+}
+.feed-item.type-chat { border-left: 3px solid #4fc3f7; }
+.feed-item.type-thought { border-left: 3px solid #ba68c8; opacity: 0.8; }
+.feed-item.type-world_event { border-left: 3px solid #ffd54f; background: rgba(255,213,79,0.08); }
+.feed-item.type-emotion_change { border-left: 3px solid #ff8a65; }
+.feed-item.type-action { border-left: 3px solid #81c784; }
+.feed-time { font-size: 0.75em; opacity: 0.5; white-space: nowrap; padding-top: 2px; }
+.feed-icon { font-size: 1em; }
+.feed-content { flex: 1; line-height: 1.4; }
+.feed-content strong { color: #90caf9; }
+.feed-target { color: #ce93d8; }
+.feed-empty { text-align: center; opacity: 0.4; padding: 20px; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }

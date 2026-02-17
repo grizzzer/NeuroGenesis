@@ -1,0 +1,6 @@
+.relationship-graph { display: flex; flex-direction: column; }
+.relationship-graph h3 { margin: 0 0 4px; }
+.graph-legend { display: flex; gap: 12px; font-size: 0.75em; opacity: 0.7; margin-bottom: 6px; }
+.legend-item { display: flex; align-items: center; gap: 4px; }
+.dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+.graph-svg { flex: 1; width: 100%; min-height: 0; border-radius: 8px; background: rgba(0,0,0,0.2); }

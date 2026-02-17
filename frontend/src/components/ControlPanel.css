@@ -1,0 +1,94 @@
+.control-panel h3 { margin: 0 0 12px; }
+.control-section { margin-bottom: 14px; }
+.control-section label { display: block; font-size: 0.85em; font-weight: 600; margin-bottom: 6px; }
+.control-section input[type="range"] { width: 100%; accent-color: #4fc3f7; }
+.control-section select {
+  width: 100%; padding: 7px 10px; border-radius: 8px; margin-bottom: 6px;
+  background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15);
+  color: #fff; font-size: 0.85em;
+}
+.input-row { display: flex; gap: 6px; }
+.input-row input {
+  flex: 1; padding: 7px 10px; border-radius: 8px;
+  background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15);
+  color: #fff; font-size: 0.85em;
+}
+.input-row input:focus { outline: none; border-color: rgba(255,255,255,0.3); }
+.input-row button {
+  padding: 7px 12px; border-radius: 8px; border: none;
+  background: #4fc3f7; color: #000; cursor: pointer; font-weight: 700;
+}
+.input-row button:hover { background: #29b6f6; }
+.preset-events { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
+.preset-btn {
+  padding: 4px 8px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.12);
+  background: rgba(255,255,255,0.05); color: #fff; font-size: 0.72em;
+  cursor: pointer; transition: all 0.15s;
+}
+.preset-btn:hover { background: rgba(255,255,255,0.15); }
+
+.agent-btn-row { display: flex; gap: 6px; margin-bottom: 6px; }
+.add-agent-btn {
+  flex: 1; padding: 8px; border-radius: 8px; border: 1px dashed rgba(255,255,255,0.25);
+  background: rgba(255,255,255,0.05); color: #fff; cursor: pointer; font-size: 0.82em;
+  transition: all 0.15s;
+}
+.add-agent-btn:hover { background: rgba(255,255,255,0.12); }
+.generate-btn {
+  flex: 1; padding: 8px; border-radius: 8px; border: 1px solid rgba(171,71,188,0.4);
+  background: rgba(171,71,188,0.15); color: #ce93d8; cursor: pointer; font-size: 0.82em;
+  transition: all 0.15s; font-weight: 600;
+}
+.generate-btn:hover { background: rgba(171,71,188,0.25); }
+.generate-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.add-agent-form {
+  margin-top: 8px; display: flex; flex-direction: column; gap: 6px;
+  padding: 10px; border-radius: 8px; background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.1);
+}
+.add-agent-form input, .add-agent-form textarea {
+  width: 100%; padding: 7px 10px; border-radius: 8px; box-sizing: border-box;
+  background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15);
+  color: #fff; font-size: 0.82em; font-family: inherit; resize: vertical;
+}
+.add-agent-form input:focus, .add-agent-form textarea:focus { outline: none; border-color: rgba(255,255,255,0.3); }
+
+.avatar-picker { display: flex; flex-wrap: wrap; gap: 4px; }
+.avatar-opt {
+  width: 32px; height: 32px; border-radius: 8px; border: 2px solid transparent;
+  background: rgba(255,255,255,0.06); cursor: pointer; font-size: 1.1em;
+  display: flex; align-items: center; justify-content: center; padding: 0;
+}
+.avatar-opt.selected { border-color: #4fc3f7; background: rgba(79,195,247,0.15); }
+.avatar-opt:hover { background: rgba(255,255,255,0.12); }
+
+.create-btn {
+  padding: 8px; border-radius: 8px; border: none;
+  background: #4caf50; color: #fff; cursor: pointer; font-weight: 700; font-size: 0.85em;
+}
+.create-btn:hover { background: #43a047; }
+.create-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.agent-delete-list { margin-top: 8px; }
+.agent-delete-item {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 4px 8px; border-radius: 6px; margin-bottom: 4px;
+  background: rgba(255,255,255,0.04); font-size: 0.82em;
+}
+.delete-btn {
+  padding: 2px 8px; border-radius: 6px; border: none;
+  background: rgba(244,67,54,0.3); color: #f44336; cursor: pointer; font-size: 0.8em;
+}
+.delete-btn:hover { background: rgba(244,67,54,0.5); }
+
+.agent-response {
+  margin-top: 6px; padding: 8px 10px; border-radius: 8px;
+  background: rgba(79,195,247,0.08); border: 1px solid rgba(79,195,247,0.2);
+  font-size: 0.8em; line-height: 1.4; max-height: 120px; overflow-y: auto;
+  white-space: pre-wrap; word-break: break-word;
+}
+.response-text { color: #b3e5fc; }
+.command-hint {
+  margin-top: 4px; font-size: 0.7em; opacity: 0.4; font-style: italic;
+}
